@@ -1,5 +1,9 @@
 I plan on publishing on Docker soon. For setting up via Docker commandline or docker-compose, I figured I'd include a gist of the Environment Variables TAM's server will recognize.
 
+## API_PW
+
+Sets a password for API generation (in settings window) and enables secure mode (API key is required to see anything or make any changes).
+
 ## DB_TYPE
 
 Expected Values:
