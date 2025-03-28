@@ -1,0 +1,19 @@
+- [Home](https://www.github.com/dbob16/tam-api/wiki/)
+- [Setup Instructions](https://www.github.com/dbob16/tam-api/wiki/Setup-Instructions)
+    - [Offline Mode](https://www.github.com/dbob16/tam-api/wiki/Setup-Instructions#offline-mode)
+    - [Prefix Manager](https://www.github.com/dbob16/tam-api/wiki/Setup-Instructions#prefix-manager)
+    - [Portable Mode](https://www.github.com/dbob16/tam-api/wiki/Setup-Instructions#portable-mode)
+    - [Setting Up a Server](https://www.github.com/dbob16/tam-api/wiki/Setup-Instructions#setting-up-a-server)
+- [Backup and Restore](https://www.github.com/dbob16/tam-api/wiki/Backup-and-Restore)
+    - [Accessing GUI](https://www.github.com/dbob16/tam-api/wiki/Backup-and-Restore#accessing-the-graphical-dialog)
+    - [Push and Pull Buttons](https://www.github.com/dbob16/tam-api/wiki/Backup-and-Restore#push-and-pull-buttons)
+    - [Command Line](https://www.github.com/dbob16/tam-api/wiki/Backup-and-Restore#command-line)
+- [Environment Variables (Server)](https://github.com/dbob16/tam-api/wiki/Environment-Variables)
+    - [API_PW](https://github.com/dbob16/tam-api/wiki/Environment-Variables#api_pw)
+        - Sets password to generate API keys. Enables api security when set.
+    - [SS_MODE](https://github.com/dbob16/tam-api/wiki/Environment-Variables#ss_mode)
+        - Pairs API keys to IP addresses when set.
+    - [DB_TYPE](https://github.com/dbob16/tam-api/wiki/Environment-Variables#db_type)
+        - Sets DB Type between "LOCAL" (SQLite) and "MARIADB".
+    - [MARIADB Credentials](https://github.com/dbob16/tam-api/wiki/Environment-Variables#mariadb_host)
+        - Click to see the environment variables to set MariaDB credentials, such as the host, username, password, and database.
