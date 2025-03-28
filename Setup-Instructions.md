@@ -10,8 +10,6 @@ To put simply, you just have to navigate to the latest [release](https://github.
 
 If there is an existing configuration and you want to go back to offline mode, simply blank out the Base URL in settings, and click save. TAM should automatically revert to Offline mode as indicated at the bottom.
 
-![Screenshot of TAM Main Menu with Offline Mode circled](/pics/offline-mode.png)
-
 ### Prefix Manager
 
 TAM -> Settings -> Prefix Manager: Is where you go to create, update, or remove prefixes. At least one prefix is required to enter any data.
